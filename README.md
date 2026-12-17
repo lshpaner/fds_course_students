@@ -10,7 +10,7 @@ and a text corpus for the later chapters.
 
 **Read the book:** https://lshpaner.github.io/fds_course/
 
-Author: Leon Shpaner, M.S. All materials are original and owned by the author.
+Author: Leonid Shpaner, M.S. All materials are original and owned by the author.
 
 ## Chapters
 
